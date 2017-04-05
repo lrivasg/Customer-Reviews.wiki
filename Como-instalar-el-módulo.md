@@ -18,6 +18,9 @@ En tu FTP abre el proyecto donde quieres instalar el módulo y sigue los siguien
 
 8.- En la ruta de tu proyecto **skin/frontend/base/default/css/** copia la carpeta del módulo llamada **lrg** que se encuentra en la misma ruta en el módulo.
 
+### Instalación mediante modgit
+
+1.- En la ruta root del proyecto ejecutamos **modgit add customerreviews https://github.com/lrivasg/Customer-Reviews.git**
 
 ### Limpiar Caché
 
