@@ -1,1 +1,1 @@
-Welcome to the Customer-Reviews wiki!
+Welcome to the Customer Reviews wiki!
