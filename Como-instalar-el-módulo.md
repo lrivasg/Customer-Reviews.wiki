@@ -14,7 +14,11 @@ En tu FTP abre el proyecto donde quieres instalar el módulo y sigue los siguien
 
 5.- En la ruta de tu proyecto **app/locale/en_US/template/email** copia el fichero CSV del módulo llamado **lrg_reminderreview.html** que se encuentra en la misma ruta en el módulo.
 
-### Limpiar Caché
+6.- En la ruta de tu proyecto **skin/frontend/base/default/css/** copia la carpeta del módulo llamada **lrg** que se encuentra en la misma ruta en el módulo.
+
+
+### Limpiar Caché
+
 
 Es muy importante que después de instalarlo limpies la caché de tu sitio para que el módulo funcione, para ello sigue estos pasos:
 
